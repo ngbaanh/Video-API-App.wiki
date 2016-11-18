@@ -40,8 +40,8 @@ _Để xử lí được Video với wistia thì phải upload video lên 1 proj
 - Từ hashed_id ở trên (ví dụ: `abc123`), lấy asset info lại địa chỉ: `https://api.wistia.com/v1/medias/abc123.json?api_password=access_token_ở_đây` theo phương thức GET.
 - JSON trả về 1 đống, không cần quan tâm thứ khác, tìm đến `assets[0].url` (sẽ có nhiều format khác nhau nhưng cái đầu tiên là video gốc), url có dạng `http://embed.wistia.com/deliveries/abc_def_xyz.bin`
 - Từ `url` ở trên, bỏ đuôi `bin`, đổi thành đuôi `jpg`, thêm param `video_still_time` vị trí hình của giây thứ nào đó thành `http://embed.wistia.com/deliveries/abc_def_xyz.jpg?video_still_time=5`
-- Địa chỉ trên sẽ trả về hình ở giây thứ 5 trong video.
-- Ví dụ hình cho video ở trên: http://embed.wistia.com/deliveries/363d2d7457a6df00339ba92f51537a26581674c8.jpg?video_still_time=5
+- Địa chỉ trên sẽ trả về hình ở giây thứ 5 trong video. Ví dụ hình cho video ở trên: http://embed.wistia.com/deliveries/363d2d7457a6df00339ba92f51537a26581674c8.jpg?video_still_time=5
+- Lấy URL này nhét vào FaceAPI của Microsoft để tiến hành nhận dạng khuôn mặt.
 
 ## Xong.
 _Nguyễn Bá Anh; baanh.nguyen@outlook.com_
